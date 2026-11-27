@@ -1,5 +1,4 @@
-# erica-londrisoft[erica.md](https://github.com/user-attachments/files/35518995/erica.md)
-## 💙 Olá, meu nome é {Erica}! 👋
+## 💙 Olá, meu nome é Erica! 👋
 
 Analista de implantação Sr. - Londrisoft.
 
